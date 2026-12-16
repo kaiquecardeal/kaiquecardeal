@@ -15,7 +15,7 @@
  
 ######  println(" Sobre mim: Sou um estudante de Análise e Desenvolvimento de Sistemas com um forte interesse em desenvolvimento **Back-end**.  
 ######   Atuo na manutenção e atualização de softwares, com foco na correção de erros e melhorias que otimizem o funcionamento dos sistemas.
-###### Atualmente estagiando pela: Motora.ai**");
+###### Estagiei como Desenvolvedor Full Stack na Motora.ai, de dezembro de 2025 a dezembro de 2026, com foco em Flutter.");
   
 #### }
 
@@ -45,5 +45,5 @@
 
 ### Social Network
 <div>
- <a href="https://www.linkedin.com/in/kaique-cardeal-69296837a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+ <a href="https://www.linkedin.com/in/kaique-cardeal/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </div>
